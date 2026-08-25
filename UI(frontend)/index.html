@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flood Monitoring System</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="topbar">
+    <span id="datetime"></span>
+</div>
+
+<div id="searchBox">
+    <input type="text" id="districtSearch" placeholder="Search District..." autocomplete="off" />
+    <button id="langToggle">தமிழ்</button>
+    <div id="suggestions"></div>
+</div>
+
+<div id="dashboard">
+    <h2>Flood Monitoring System</h2>
+</div>
+
+<div id="weatherPanel">
+    <h3>Current Weather</h3>
+
+    <div class="weather-item">
+        <span class="weather-label">Temperature:</span>
+        <span id="temperature">Loading...</span>
+    </div>
+
+    <div class="weather-item">
+        <span class="weather-label">Wind Speed:</span>
+        <span id="condition">Loading...</span>
+    </div>
+
+    <div class="weather-item">
+        <span class="weather-label">Real-Time Rain:</span>
+        <span id="realtimeRain">Loading...</span>
+    </div>
+</div>
+
+<div id="rankingPanel">
+  <h3>High Risk Districts</h3>
+  <div id="rankingList">Loading...</div>
+</div>
+
+<div id="legend">
+    <h4>Flood Risk Level</h4>
+    <div><span class="safe"></span> <span id="legendSafe">Safe</span></div>
+    <div><span class="moderate"></span> <span id="legendModerate">Moderate Risk</span></div>
+    <div><span class="severe"></span> <span id="legendSevere">Severe Flood Risk</span></div>
+</div>
+
+<div id="map"></div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

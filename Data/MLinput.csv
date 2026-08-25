@@ -1,0 +1,133 @@
+Year,Month,Rainfall_mm,flood_risk
+2015,Jan,3.2,Safe
+2015,Feb,0.0,
+2015,Mar,12.4,Safe
+2015,Apr,42.1,Safe
+2015,May,55.3,Safe
+2015,Jun,89.7,Safe
+2015,Jul,102.5,Safe
+2015,Aug,121.8,Safe
+2015,Sep,145.6,Safe
+2015,Oct,342.7,Moderate Risk
+2015,Nov,1047.6,Severe Flood Risk
+2015,Dec,612.4,Moderate Risk
+2016,Jan,5.1,Safe
+2016,Feb,0.0,
+2016,Mar,18.2,Safe
+2016,Apr,36.7,Safe
+2016,May,62.4,Safe
+2016,Jun,78.9,Safe
+2016,Jul,95.2,Safe
+2016,Aug,110.3,Safe
+2016,Sep,132.5,Safe
+2016,Oct,298.4,Moderate Risk
+2016,Nov,432.1,Moderate Risk
+2016,Dec,210.7,Moderate Risk
+2017,Jan,12.3,Safe
+2017,Feb,0.0,
+2017,Mar,8.5,Safe
+2017,Apr,24.6,Safe
+2017,May,52.1,Safe
+2017,Jun,76.4,Safe
+2017,Jul,88.9,Safe
+2017,Aug,102.7,Safe
+2017,Sep,128.4,Safe
+2017,Oct,265.3,Moderate Risk
+2017,Nov,612.8,Moderate Risk
+2017,Dec,342.6,Moderate Risk
+2018,Jan,9.4,Safe
+2018,Feb,0.0,
+2018,Mar,15.2,Safe
+2018,Apr,28.7,Safe
+2018,May,61.3,Safe
+2018,Jun,82.5,Safe
+2018,Jul,97.6,Safe
+2018,Aug,115.4,Safe
+2018,Sep,134.2,Safe
+2018,Oct,289.1,Moderate Risk
+2018,Nov,423.7,Moderate Risk
+2018,Dec,198.5,Safe
+2019,Jan,7.8,Safe
+2019,Feb,0.0,
+2019,Mar,11.6,Safe
+2019,Apr,33.2,Safe
+2019,May,58.9,Safe
+2019,Jun,74.1,Safe
+2019,Jul,92.4,Safe
+2019,Aug,108.6,Safe
+2019,Sep,126.7,Safe
+2019,Oct,276.5,Moderate Risk
+2019,Nov,512.9,Moderate Risk
+2019,Dec,221.4,Moderate Risk
+2020,Jan,10.2,Safe
+2020,Feb,0.0,
+2020,Mar,13.7,Safe
+2020,Apr,31.8,Safe
+2020,May,59.4,Safe
+2020,Jun,80.6,Safe
+2020,Jul,96.1,Safe
+2020,Aug,112.3,Safe
+2020,Sep,138.9,Safe
+2020,Oct,301.2,Moderate Risk
+2020,Nov,478.6,Moderate Risk
+2020,Dec,205.7,Moderate Risk
+2021,Jan,14.1,Safe
+2021,Feb,0.0,
+2021,Mar,17.9,Safe
+2021,Apr,35.6,Safe
+2021,May,64.8,Safe
+2021,Jun,83.2,Safe
+2021,Jul,99.5,Safe
+2021,Aug,117.8,Safe
+2021,Sep,141.6,Safe
+2021,Oct,322.4,Moderate Risk
+2021,Nov,612.3,Moderate Risk
+2021,Dec,254.9,Moderate Risk
+2022,Jan,11.7,Safe
+2022,Feb,0.0,
+2022,Mar,12.9,Safe
+2022,Apr,29.4,Safe
+2022,May,57.6,Safe
+2022,Jun,79.8,Safe
+2022,Jul,94.7,Safe
+2022,Aug,111.2,Safe
+2022,Sep,136.4,Safe
+2022,Oct,295.8,Moderate Risk
+2022,Nov,502.1,Moderate Risk
+2022,Dec,228.5,Moderate Risk
+2023,Jan,13.5,Safe
+2023,Feb,0.0,
+2023,Mar,16.4,Safe
+2023,Apr,34.2,Safe
+2023,May,62.9,Safe
+2023,Jun,85.1,Safe
+2023,Jul,101.7,Safe
+2023,Aug,119.3,Safe
+2023,Sep,142.8,Safe
+2023,Oct,308.6,Moderate Risk
+2023,Nov,547.2,Moderate Risk
+2023,Dec,239.4,Moderate Risk
+2024,Jan,12.9,Safe
+2024,Feb,0.0,
+2024,Mar,14.8,Safe
+2024,Apr,32.5,Safe
+2024,May,60.7,Safe
+2024,Jun,82.9,Safe
+2024,Jul,98.6,Safe
+2024,Aug,116.4,Safe
+2024,Sep,140.1,Safe
+2024,Oct,299.7,Moderate Risk
+2024,Nov,521.6,Moderate Risk
+2024,Dec,233.8,Moderate Risk
+2025,Jan,28.2,Safe
+2025,Feb,0.2,Safe
+2025,Mar,14.6,Safe
+2025,Apr,42.3,Safe
+2025,May,63.5,Safe
+2025,Jun,87.4,Safe
+2025,Jul,102.8,Safe
+2025,Aug,118.9,Safe
+2025,Sep,139.2,Safe
+2025,Oct,310.5,Moderate Risk
+2025,Nov,512.7,Moderate Risk
+2025,Dec,243.2,Moderate Risk
